@@ -1,0 +1,57 @@
+{
+  "claude": {
+    "shadcn": "npx shadcn@latest mcp init --client claude",
+    "mobbin": "claude mcp add mobbin --scope user --transport http https://api.mobbin.com/mcp --header \"Authorization: Bearer ${MOBBIN_TOKEN}\"",
+    "refero": "claude mcp add refero --scope user --transport http https://api.refero.design/mcp --header \"Authorization: Bearer ${REFERO_TOKEN}\"",
+    "betterDesign": "npx better-design",
+    "dembrandt": "npx -y dembrandt mcp",
+    "playwright": "npx @playwright/mcp@latest"
+  },
+  "cursor": {
+    "mobbin": {
+      "type": "http",
+      "url": "https://api.mobbin.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MOBBIN_TOKEN}"
+      }
+    },
+    "refero": {
+      "type": "http",
+      "url": "https://api.refero.design/mcp",
+      "headers": {
+        "Authorization": "Bearer ${REFERO_TOKEN}"
+      }
+    },
+    "dembrandt": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "dembrandt",
+        "mcp"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    }
+  },
+  "codex": {
+    "note": "Preencher tokens no ambiente; não gravar segredos neste arquivo.",
+    "dembrandt": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "dembrandt",
+        "mcp"
+      ]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    }
+  }
+}

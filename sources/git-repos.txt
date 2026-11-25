@@ -1,0 +1,17 @@
+https://github.com/21st-dev/magic-mcp
+https://github.com/Leonxlnx/taste-skill
+https://github.com/VoltAgent/awesome-claude-design
+https://github.com/VoltAgent/awesome-design-md
+https://github.com/anthropics/skills
+https://github.com/dembrandt/dembrandt
+https://github.com/google-labs-code/design.md
+https://github.com/jnsahaj/tweakcn
+https://github.com/magicuidesign/mcp
+https://github.com/marvkr/better-design
+https://github.com/microsoft/playwright-mcp
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+https://github.com/pbakaus/impeccable
+https://github.com/rbadillap/registry.directory
+https://github.com/sarveshsea/m-moire
+https://github.com/satnaing/shadcn-admin
+https://github.com/vercel-labs/web-interface-guidelines
