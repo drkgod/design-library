@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "design-library": {
+      "command": "pnpm",
+      "args": ["mcp:start"],
+      "cwd": "/CAMINHO/ABSOLUTO/design-library",
+      "env": {
+        "DESIGN_LIBRARY_DATA_DIR": "/CAMINHO/ABSOLUTO/design-library/data"
+      }
+    }
+  }
+}

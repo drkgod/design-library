@@ -77,6 +77,17 @@ pnpm search "login"
 - A licença é metadado e precisa ser revista antes de redistribuição ou entrega derivada.
 - Referências de outras marcas servem para estudo; identidade de terceiros não deve ser entregue como identidade de cliente.
 
-## Próxima etapa
+## MCP local e offline — implementado
 
-Construir o servidor MCP sobre `records` e `records_fts`, usando o pacote local e sem coleta on demand.
+O MCP está implementado em `src/mcp/` e usa o acervo local sem coleta on demand. Ferramentas: `library_stats`, `search_design`, `get_component`, `get_style`, `get_rule`, `get_reference`, `get_install_recipe` e `compose_ui_kit`.
+
+```bash
+pnpm mcp:doctor  # valida protocolo, banco, buscas, código e kit de CRM
+pnpm mcp:start   # stdio para Claude Code, Cursor e Codex
+```
+
+Configurações em `mcp/claude-code.json`, `mcp/cursor.json` e `mcp/codex.toml`. Guia completo em `mcp/README.md` e plano em `docs/plano-mcp.md`.
+
+HTTP privado opcional: `MCP_AUTH_TOKEN=<token-longo> pnpm mcp:http`. Não expor diretamente na internet.
+
+Validação atual: 16 testes aprovados, stdio real e HTTP privado com autenticação testados; kit de CRM com 8 peças e nenhuma lacuna.

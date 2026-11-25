@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22 <27" },
+  "engines": {
+    "node": ">=22 <27"
+  },
   "packageManager": "pnpm@10.28.2",
   "scripts": {
     "test": "vitest run",
@@ -17,9 +19,13 @@
     "collect:references": "tsx src/collectors/references.ts",
     "build:db": "tsx src/build-db.ts",
     "search": "tsx src/search.ts",
-    "report": "tsx src/report.ts"
+    "report": "tsx src/report.ts",
+    "mcp:start": "tsx src/mcp/start.ts",
+    "mcp:doctor": "tsx src/mcp/doctor.ts",
+    "mcp:http": "tsx src/mcp/http.ts"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
     "better-sqlite3": "^12.6.2",
     "cheerio": "^1.1.2",
     "dotenv": "^17.2.3",
@@ -30,7 +36,9 @@
   },
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.6",
     "@types/node": "^22.19.3",
+    "express": "^5.3.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
     "vitest": "^4.0.18"
