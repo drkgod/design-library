@@ -1,0 +1,38 @@
+{
+  "name": "design-library",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22 <27" },
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "collect:sources": "python3 scripts/build_sources.py --check",
+    "collect:shadcn-directory": "tsx src/collectors/shadcn-directory.ts",
+    "collect:shadcn-items": "tsx src/collectors/shadcn-items.ts",
+    "collect:git-repos": "tsx src/collectors/git-repos.ts",
+    "collect:galleries": "tsx src/collectors/galleries.ts",
+    "collect:site-capture": "tsx src/collectors/site-capture.ts",
+    "collect:references": "tsx src/collectors/references.ts",
+    "build:db": "tsx src/build-db.ts",
+    "search": "tsx src/search.ts",
+    "report": "tsx src/report.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3",
+    "p-limit": "^7.2.0",
+    "playwright": "^1.58.2",
+    "yaml": "^2.8.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.19.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
