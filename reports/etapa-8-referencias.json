@@ -1,0 +1,11 @@
+{
+  "referencias": 109,
+  "mcps": [
+    "shadcn",
+    "mobbin",
+    "refero",
+    "betterDesign",
+    "dembrandt",
+    "playwright"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "etapa": 7,
+  "inicio": "2026-11-25T13:32:26.204Z",
+  "fim": "2026-11-25T13:33:05.874Z",
+  "selecionados": 10,
+  "resultados": [
+    {
+      "url": "https://mobbin.com",
+      "status": "ok",
+      "dir": "data/library/styles/mobbin.com"
+    },
+    {
+      "url": "https://refero.design",
+      "status": "ok",
+      "dir": "data/library/styles/refero.design"
+    },
+    {
+      "url": "https://www.inspora.design",
+      "status": "ok",
+      "dir": "data/library/styles/www.inspora.design"
+    },
+    {
+      "url": "https://pageflows.com",
+      "status": "ok",
+      "dir": "data/library/styles/pageflows.com"
+    },
+    {
+      "url": "https://www.saasframe.io",
+      "status": "ok",
+      "dir": "data/library/styles/www.saasframe.io"
+    },
+    {
+      "url": "https://www.saasui.design",
+      "status": "ok",
+      "dir": "data/library/styles/www.saasui.design"
+    },
+    {
+      "url": "https://nicelydone.club",
+      "status": "ok",
+      "dir": "data/library/styles/nicelydone.club"
+    },
+    {
+      "url": "https://www.lapa.ninja",
+      "message": "HTTP 403 em https://www.lapa.ninja",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://land-book.com",
+      "message": "HTTP 403 em https://land-book.com",
+      "status": "erro",
+      "retryAfter": null
+    }
+  ]
+}

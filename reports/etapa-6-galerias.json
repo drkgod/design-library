@@ -1,0 +1,155 @@
+{
+  "etapa": 6,
+  "inicio": "2026-11-25T13:30:22.320Z",
+  "fim": "2026-11-25T13:30:36.422Z",
+  "limite_por_galeria": 100,
+  "resultados": [
+    {
+      "gallery": "s07-inspora-https-www-inspora-design",
+      "url": "https://www.inspora.design",
+      "status": "ok",
+      "candidates": 2,
+      "saved": 2
+    },
+    {
+      "gallery": "s07-page-flows-https-pageflows-com",
+      "url": "https://pageflows.com",
+      "status": "ok",
+      "candidates": 24,
+      "saved": 24
+    },
+    {
+      "gallery": "s07-saasframe-https-www-saasframe-io",
+      "url": "https://www.saasframe.io",
+      "status": "ok",
+      "candidates": 2,
+      "saved": 2
+    },
+    {
+      "gallery": "s07-saas-ui-design-https-www-saasui-design",
+      "url": "https://www.saasui.design",
+      "status": "ok",
+      "candidates": 6,
+      "saved": 6
+    },
+    {
+      "gallery": "s07-nicelydone-https-nicelydone-club",
+      "url": "https://nicelydone.club",
+      "status": "ok",
+      "candidates": 4,
+      "saved": 4
+    },
+    {
+      "gallery": "s07-lapa-ninja-https-www-lapa-ninja",
+      "url": "https://www.lapa.ninja",
+      "message": "HTTP 403 em https://www.lapa.ninja",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "gallery": "s07-land-book-https-land-book-com",
+      "url": "https://land-book.com",
+      "message": "HTTP 403 em https://land-book.com",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "gallery": "s07-recent-https-recent-design",
+      "url": "https://recent.design",
+      "status": "ok",
+      "candidates": 1,
+      "saved": 1
+    },
+    {
+      "gallery": "s07-awwwards-https-www-awwwards-com",
+      "url": "https://www.awwwards.com",
+      "message": "fetch failed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "gallery": "s07-siteinspire-https-www-siteinspire-com",
+      "url": "https://www.siteinspire.com",
+      "message": "HTTP 403 em https://www.siteinspire.com",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "gallery": "s07-minimal-gallery-https-minimal-gallery",
+      "url": "https://minimal.gallery",
+      "status": "ok",
+      "candidates": 9,
+      "saved": 9
+    },
+    {
+      "gallery": "s07-one-page-love-https-onepagelove-com",
+      "url": "https://onepagelove.com",
+      "status": "ok",
+      "candidates": 0,
+      "saved": 0
+    },
+    {
+      "gallery": "s07-httpster-https-httpster-net",
+      "url": "https://httpster.net",
+      "status": "ok",
+      "candidates": 26,
+      "saved": 26
+    },
+    {
+      "gallery": "s07-navbar-gallery-https-www-navbar-gallery",
+      "url": "https://www.navbar.gallery",
+      "status": "ok",
+      "candidates": 7,
+      "saved": 7
+    },
+    {
+      "gallery": "s07-dark-design-https-www-dark-design",
+      "url": "https://www.dark.design",
+      "status": "ok",
+      "candidates": 250,
+      "saved": 100
+    },
+    {
+      "gallery": "s07-collect-ui-https-collectui-com",
+      "url": "https://collectui.com",
+      "status": "ok",
+      "candidates": 11,
+      "saved": 11
+    },
+    {
+      "gallery": "s07-checklist-design-https-www-checklist-design",
+      "url": "https://www.checklist.design",
+      "status": "ok",
+      "candidates": 0,
+      "saved": 0
+    },
+    {
+      "gallery": "s07-cosmos-https-www-cosmos-so",
+      "url": "https://www.cosmos.so",
+      "status": "ok",
+      "candidates": 4,
+      "saved": 4
+    },
+    {
+      "gallery": "s07-dribbble-https-dribbble-com",
+      "url": "https://dribbble.com",
+      "status": "ok",
+      "candidates": 0,
+      "saved": 0
+    },
+    {
+      "gallery": "s07-behance-https-www-behance-net",
+      "url": "https://www.behance.net",
+      "message": "HTTP 403 em https://www.behance.net (Retry-After: 0)",
+      "status": "erro",
+      "retryAfter": "0"
+    },
+    {
+      "gallery": "s07-figma-community-https-www-figma-com-community",
+      "url": "https://www.figma.com/community",
+      "message": "HTTP 403 em https://www.figma.com/community",
+      "status": "erro",
+      "retryAfter": null
+    }
+  ]
+}
