@@ -1,0 +1,424 @@
+{
+  "generated": "2026-11-25T15:52:33.579Z",
+  "records": 188960,
+  "completeItems": 79178,
+  "failedItems": 15705,
+  "indices": 519,
+  "indexFailures": 17,
+  "byType": [
+    {
+      "tipo": "bloco",
+      "n": 47183
+    },
+    {
+      "tipo": "componente",
+      "n": 137661
+    },
+    {
+      "tipo": "estilo",
+      "n": 1691
+    },
+    {
+      "tipo": "ferramenta",
+      "n": 12
+    },
+    {
+      "tipo": "referencia",
+      "n": 293
+    },
+    {
+      "tipo": "regra",
+      "n": 104
+    },
+    {
+      "tipo": "tela",
+      "n": 2016
+    }
+  ],
+  "byLayer": [
+    {
+      "camada": "1",
+      "n": 4
+    },
+    {
+      "camada": "10",
+      "n": 11
+    },
+    {
+      "camada": "2",
+      "n": 112
+    },
+    {
+      "camada": "3",
+      "n": 115
+    },
+    {
+      "camada": "4",
+      "n": 16
+    },
+    {
+      "camada": "5",
+      "n": 188425
+    },
+    {
+      "camada": "6",
+      "n": 11
+    },
+    {
+      "camada": "7",
+      "n": 248
+    },
+    {
+      "camada": "8",
+      "n": 12
+    },
+    {
+      "camada": "9",
+      "n": 6
+    }
+  ],
+  "byStatus": [
+    {
+      "status_coleta": "completo",
+      "n": 3402
+    },
+    {
+      "status_coleta": "indice",
+      "n": 185449
+    },
+    {
+      "status_coleta": "referencia",
+      "n": 109
+    }
+  ],
+  "byCollection": [
+    {
+      "colecao": "galleries",
+      "estado": "erro",
+      "n": 6
+    },
+    {
+      "colecao": "galleries",
+      "estado": "ok",
+      "n": 15
+    },
+    {
+      "colecao": "git-repos",
+      "estado": "ok",
+      "n": 17
+    },
+    {
+      "colecao": "shadcn-directory",
+      "estado": "erro",
+      "n": 17
+    },
+    {
+      "colecao": "shadcn-directory",
+      "estado": "ok",
+      "n": 519
+    },
+    {
+      "colecao": "shadcn-items",
+      "estado": "erro",
+      "n": 15705
+    },
+    {
+      "colecao": "shadcn-items",
+      "estado": "ok",
+      "n": 79178
+    },
+    {
+      "colecao": "site-capture",
+      "estado": "erro",
+      "n": 68
+    },
+    {
+      "colecao": "site-capture",
+      "estado": "ok",
+      "n": 29
+    }
+  ],
+  "errors": [
+    {
+      "colecao": "galleries",
+      "status": 403,
+      "n": 5
+    },
+    {
+      "colecao": "galleries",
+      "status": null,
+      "n": 1
+    },
+    {
+      "colecao": "shadcn-directory",
+      "status": 403,
+      "n": 10
+    },
+    {
+      "colecao": "shadcn-directory",
+      "status": 404,
+      "n": 3
+    },
+    {
+      "colecao": "shadcn-directory",
+      "status": 402,
+      "n": 2
+    },
+    {
+      "colecao": "shadcn-directory",
+      "status": null,
+      "n": 2
+    },
+    {
+      "colecao": "shadcn-items",
+      "status": 401,
+      "n": 11908
+    },
+    {
+      "colecao": "shadcn-items",
+      "status": 403,
+      "n": 3039
+    },
+    {
+      "colecao": "shadcn-items",
+      "status": 429,
+      "n": 504
+    },
+    {
+      "colecao": "shadcn-items",
+      "status": null,
+      "n": 129
+    },
+    {
+      "colecao": "shadcn-items",
+      "status": 404,
+      "n": 62
+    },
+    {
+      "colecao": "shadcn-items",
+      "status": 503,
+      "n": 33
+    },
+    {
+      "colecao": "shadcn-items",
+      "status": 502,
+      "n": 30
+    },
+    {
+      "colecao": "site-capture",
+      "status": null,
+      "n": 68
+    }
+  ],
+  "topSources": [
+    {
+      "fonte": "@registrydirectory",
+      "n": 48426
+    },
+    {
+      "fonte": "@keyline",
+      "n": 30195
+    },
+    {
+      "fonte": "@hugeicons-animated-vue",
+      "n": 6122
+    },
+    {
+      "fonte": "@shadcnblocks",
+      "n": 5790
+    },
+    {
+      "fonte": "@iconaut",
+      "n": 5456
+    },
+    {
+      "fonte": "@shadcn-ui-blocks",
+      "n": 4022
+    },
+    {
+      "fonte": "@designali",
+      "n": 3123
+    },
+    {
+      "fonte": "@animateicons",
+      "n": 2852
+    },
+    {
+      "fonte": "@beste-ui",
+      "n": 2586
+    },
+    {
+      "fonte": "@reui",
+      "n": 2038
+    },
+    {
+      "fonte": "@vadivam",
+      "n": 2021
+    },
+    {
+      "fonte": "@coolicons",
+      "n": 1918
+    },
+    {
+      "fonte": "@000h-cojeev",
+      "n": 1876
+    },
+    {
+      "fonte": "@cnippet",
+      "n": 1450
+    },
+    {
+      "fonte": "@shadcn-space",
+      "n": 1368
+    },
+    {
+      "fonte": "@movin",
+      "n": 1350
+    },
+    {
+      "fonte": "@shadcnuikit",
+      "n": 1328
+    },
+    {
+      "fonte": "@react-bits",
+      "n": 1286
+    },
+    {
+      "fonte": "@ndeko",
+      "n": 1216
+    },
+    {
+      "fonte": "@watermelon",
+      "n": 1178
+    },
+    {
+      "fonte": "@logoforge",
+      "n": 1031
+    },
+    {
+      "fonte": "@astryx",
+      "n": 1023
+    },
+    {
+      "fonte": "@hyperblur",
+      "n": 1000
+    },
+    {
+      "fonte": "@uiable",
+      "n": 965
+    },
+    {
+      "fonte": "@remocn",
+      "n": 940
+    },
+    {
+      "fonte": "@hextaui",
+      "n": 904
+    },
+    {
+      "fonte": "@0nlytype",
+      "n": 848
+    },
+    {
+      "fonte": "@esuiss",
+      "n": 817
+    },
+    {
+      "fonte": "@soundcn",
+      "n": 816
+    },
+    {
+      "fonte": "@animate-ui",
+      "n": 789
+    }
+  ],
+  "missingIndices": [
+    {
+      "chave": "@amplo",
+      "erro": "{\"message\":\"HTTP 403 em https://amplo.ale.design/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@billingsdk",
+      "erro": "{\"message\":\"HTTP 403 em https://billingsdk.com/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@blockus",
+      "erro": "{\"message\":\"JSON inválido em https://blockus.lndevui.com/r/registry.json: Unexpected token '<', \\\"<!DOCTYPE \\\"... is not valid JSON\",\"status\":null,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@chamaac",
+      "erro": "{\"message\":\"HTTP 403 em https://chamaac.com/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@heatmap",
+      "erro": "{\"message\":\"HTTP 403 em https://shadcn-heatmap.pages.dev/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@mui-treasury",
+      "erro": "{\"message\":\"HTTP 403 em https://mui-treasury.com/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@n3wth",
+      "erro": "{\"message\":\"JSON inválido em https://kit.n3wth.com/r/registry.json: Unexpected token '<', \\\"<!DOCTYPE \\\"... is not valid JSON\",\"status\":null,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@phucbm",
+      "erro": "{\"message\":\"HTTP 404 em https://phucbm.com/r/registry.json\",\"status\":404,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@prestige",
+      "erro": "{\"message\":\"HTTP 403 em https://prestigeui.com/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@ratneshc",
+      "erro": "{\"message\":\"HTTP 402 em https://ratneshc.com/r/registry.json\",\"status\":402,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@scrollxui",
+      "erro": "{\"message\":\"HTTP 402 em https://www.scrollxui.dev/registry/registry.json\",\"status\":402,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@shadcn-studio",
+      "erro": "{\"message\":\"HTTP 404 em https://shadcnstudio.com/r/default/registry.json\",\"status\":404,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@shadcn-table",
+      "erro": "{\"message\":\"HTTP 404 em https://www.shadcn-table.com/r/default/registry.json\",\"status\":404,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@shoogle",
+      "erro": "{\"message\":\"HTTP 403 em https://shoogle.dev/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@skecher-ui",
+      "erro": "{\"message\":\"HTTP 403 em https://skecher-ui.com/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@spaceui",
+      "erro": "{\"message\":\"HTTP 403 em https://www.spaceui.one/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    },
+    {
+      "chave": "@svgl",
+      "erro": "{\"message\":\"HTTP 403 em https://svgl.app/r/registry.json\",\"status\":403,\"retryAfter\":null}"
+    }
+  ],
+  "searchResults": [
+    {
+      "consulta": "data table filtros",
+      "resultados": 232
+    },
+    {
+      "consulta": "pricing",
+      "resultados": 1996
+    },
+    {
+      "consulta": "dashboard kpi",
+      "resultados": 239
+    },
+    {
+      "consulta": "login",
+      "resultados": 537
+    }
+  ],
+  "sqliteBytes": 244473856
+}

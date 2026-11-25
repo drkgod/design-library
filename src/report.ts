@@ -1,0 +1,32 @@
+import Database from 'better-sqlite3';
+import { statfsSync, statSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
+import path from 'node:path';
+
+const file = path.resolve(process.env.DESIGN_LIBRARY_DATA_DIR ?? 'data', 'library.db');
+const db = new Database(file, { readonly: true });
+const scalar = (sql: string) => (db.prepare(sql).get() as { n: number }).n;
+const rows = (sql: string) => db.prepare(sql).all();
+const byType = rows('SELECT tipo, count(*) n FROM records GROUP BY tipo ORDER BY tipo');
+const byLayer = rows('SELECT camada, count(*) n FROM records GROUP BY camada ORDER BY camada');
+const byStatus = rows('SELECT status_coleta, count(*) n FROM records GROUP BY status_coleta ORDER BY status_coleta');
+const byCollection = rows('SELECT colecao, estado, count(*) n FROM collection_state GROUP BY colecao, estado ORDER BY colecao, estado');
+const errors = rows("SELECT colecao, json_extract(erro,'$.status') status, count(*) n FROM collection_state WHERE estado='erro' GROUP BY colecao,status ORDER BY colecao,n DESC");
+const topSources = rows('SELECT fonte, count(*) n FROM records GROUP BY fonte ORDER BY n DESC LIMIT 30');
+const missingIndices = rows("SELECT chave,erro FROM collection_state WHERE colecao='shadcn-directory' AND estado='erro' ORDER BY chave");
+const searches = ['data table filtros','pricing','dashboard kpi','login'];
+const { ftsQuery } = await import('./lib/db.js');
+const searchResults = searches.map(q => ({ consulta: q, resultados: scalarArgs('SELECT count(*) n FROM records_fts WHERE records_fts MATCH ?', ftsQuery(q)) }));
+function scalarArgs(sql: string, arg: string) { return (db.prepare(sql).get(arg) as { n: number }).n; }
+const completeItems = scalar("SELECT count(*) n FROM collection_state WHERE colecao='shadcn-items' AND estado='ok'");
+const failedItems = scalar("SELECT count(*) n FROM collection_state WHERE colecao='shadcn-items' AND estado='erro'");
+const indices = scalar("SELECT count(*) n FROM collection_state WHERE colecao='shadcn-directory' AND estado='ok'");
+const indexFailures = scalar("SELECT count(*) n FROM collection_state WHERE colecao='shadcn-directory' AND estado='erro'");
+const records = scalar('SELECT count(*) n FROM records');
+const bytes = statSync(file).size;
+const generated = new Date().toISOString();
+const md = `# Relatório final — design-library\n\nGerado em ${generated} a partir de \`data/library.db\`. **Relatório de cobertura real, não promessa de completude.**\n\n## Resumo\n\n- Registros no banco (inclui índices e referências): **${records.toLocaleString('pt-BR')}**.\n- Itens shadcn com código salvo e confirmado: **${completeItems.toLocaleString('pt-BR')}**.\n- Falhas de itens registradas: **${failedItems.toLocaleString('pt-BR')}**.\n- Índices shadcn válidos: **${indices}**; falhas de índice: **${indexFailures}**.\n- Diretório oficial: 593 registries; 57 foram marcados \`unavailable\` e não processados.\n- Total anunciado pelo diretório: 158.618 itens. Esse número não representa downloads concluídos.\n- Banco SQLite: ${(bytes / 1024 / 1024).toFixed(1)} MiB, com FTS5.\n\n## Registros por tipo\n\n| Tipo | Quantidade |\n|---|---:|\n${byType.map((r: any) => `| ${r.tipo} | ${r.n.toLocaleString('pt-BR')} |`).join('\n')}\n\n## Registros por camada\n\n| Camada | Quantidade |\n|---|---:|\n${byLayer.map((r: any) => `| ${r.camada ?? 'null'} | ${r.n.toLocaleString('pt-BR')} |`).join('\n')}\n\n## Status dos registros\n\n| Status | Quantidade |\n|---|---:|\n${byStatus.map((r: any) => `| ${r.status_coleta} | ${r.n.toLocaleString('pt-BR')} |`).join('\n')}\n\n## Coletas\n\n| Coleta | Estado | Quantidade |\n|---|---|---:|\n${byCollection.map((r: any) => `| ${r.colecao} | ${r.estado} | ${r.n.toLocaleString('pt-BR')} |`).join('\n')}\n\n## Erros por HTTP\n\n| Coleta | HTTP | Quantidade |\n|---|---:|---:|\n${errors.map((r: any) => `| ${r.colecao} | ${r.status ?? 'outro'} | ${r.n.toLocaleString('pt-BR')} |`).join('\n')}\n\n401/402 = exige autenticação/pagamento. 403/404 = bloqueio ou ausência. Não houve bypass de login, CAPTCHA ou paywall. Erros temporários podem ser repetidos com \`--resume\`; erros permanentes são pulados nessa modalidade.\n\n## Índices não obtidos\n\n${missingIndices.map((r: any) => `- ${r.chave}: ${r.erro}`).join('\n')}\n\n## Fontes com mais registros\n\n| Fonte | Registros |\n|---|---:|\n${topSources.map((r: any) => `| ${r.fonte} | ${r.n.toLocaleString('pt-BR')} |`).join('\n')}\n\n## Buscas de validação\n\n${searchResults.map(r => `- \`${r.consulta}\`: ${r.resultados.toLocaleString('pt-BR')} resultados`).join('\n')}\n\n## Comandos de retomada\n\n\`\`\`bash\npnpm collect:shadcn-directory\npnpm collect:shadcn-items --resume\npnpm collect:git-repos --resume\npnpm collect:galleries --max-sites 500\npnpm collect:site-capture --max-sites 500 --resume\npnpm collect:references\npnpm build:db\npnpm report\n\`\`\`\n\n## Pendências e limites\n\n- SITES_PROPRIOS veio vazio; nenhum site próprio foi inventado.\n- A captura de galerias é uma amostra das páginas públicas acessíveis, não o acervo integral pago.\n- Mobbin e Refero ficaram como referências/configuração de MCP oficial, sem conteúdo pago.\n- Capturas visuais guardam estilos computados observados, não tokens W3C DTCG completos.\n- O acervo inclui referências de outras marcas para estudo; identidade de terceiros não deve ser entregue como identidade de cliente.\n- A licença é metadado e precisa ser revista antes de redistribuição ou entrega derivada.\n- Próxima etapa: construir o servidor MCP sobre \`records\` e \`records_fts\`, sem nova coleta on demand.\n`;
+writeFileSync('reports/relatorio-final.md', md);
+writeFileSync('reports/relatorio-final.json', JSON.stringify({ generated, records, completeItems, failedItems, indices, indexFailures, byType, byLayer, byStatus, byCollection, errors, topSources, missingIndices, searchResults, sqliteBytes: bytes }, null, 2));
+console.log(md);
+db.close();

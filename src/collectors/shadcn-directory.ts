@@ -42,8 +42,17 @@ async function main() {
   await Promise.all(registries.map(registry => limit(async () => {
     const key = registry.name;
     try {
-      const indexUrl = registry.url.replace('{name}', 'registry');
-      const indexRaw = await http.json<unknown>(indexUrl);
+      const candidates = registry.url.includes('{style}')
+        ? ['new-york', 'default'].map(style => registry.url.replace('{style}', style).replace('{name}', 'registry'))
+        : [registry.url.replace('{name}', 'registry')];
+      let indexRaw: unknown = null;
+      let indexUrl = candidates[0]!;
+      let lastError: unknown;
+      for (const candidate of candidates) {
+        try { indexUrl = candidate; indexRaw = await http.json<unknown>(candidate); break; }
+        catch (error) { lastError = error; }
+      }
+      if (indexRaw === null) throw lastError;
       const parsed = registryIndexSchema.safeParse(indexRaw);
       if (!parsed.success) throw new Error(`Índice fora do esquema: ${parsed.error.issues.slice(0, 3).map(i => i.message).join('; ')}`);
       const index = parsed.data;

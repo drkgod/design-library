@@ -1,44 +1,9 @@
 {
   "etapa": 7,
-  "inicio": "2026-11-25T13:32:26.204Z",
-  "fim": "2026-11-25T13:33:05.874Z",
-  "selecionados": 10,
+  "inicio": "2026-11-25T13:33:28.194Z",
+  "fim": "2026-11-25T13:36:47.899Z",
+  "selecionados": 227,
   "resultados": [
-    {
-      "url": "https://mobbin.com",
-      "status": "ok",
-      "dir": "data/library/styles/mobbin.com"
-    },
-    {
-      "url": "https://refero.design",
-      "status": "ok",
-      "dir": "data/library/styles/refero.design"
-    },
-    {
-      "url": "https://www.inspora.design",
-      "status": "ok",
-      "dir": "data/library/styles/www.inspora.design"
-    },
-    {
-      "url": "https://pageflows.com",
-      "status": "ok",
-      "dir": "data/library/styles/pageflows.com"
-    },
-    {
-      "url": "https://www.saasframe.io",
-      "status": "ok",
-      "dir": "data/library/styles/www.saasframe.io"
-    },
-    {
-      "url": "https://www.saasui.design",
-      "status": "ok",
-      "dir": "data/library/styles/www.saasui.design"
-    },
-    {
-      "url": "https://nicelydone.club",
-      "status": "ok",
-      "dir": "data/library/styles/nicelydone.club"
-    },
     {
       "url": "https://www.lapa.ninja",
       "message": "HTTP 403 em https://www.lapa.ninja",
@@ -48,6 +13,512 @@
     {
       "url": "https://land-book.com",
       "message": "HTTP 403 em https://land-book.com",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://recent.design",
+      "status": "ok",
+      "dir": "data/library/styles/recent.design"
+    },
+    {
+      "url": "https://www.awwwards.com",
+      "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.awwwards.com/\", waiting until \"domcontentloaded\"\n",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.siteinspire.com",
+      "message": "HTTP 429 em https://www.siteinspire.com",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://minimal.gallery",
+      "status": "ok",
+      "dir": "data/library/styles/minimal.gallery"
+    },
+    {
+      "url": "https://onepagelove.com",
+      "status": "ok",
+      "dir": "data/library/styles/onepagelove.com"
+    },
+    {
+      "url": "https://httpster.net",
+      "message": "page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.navbar.gallery",
+      "status": "ok",
+      "dir": "data/library/styles/www.navbar.gallery"
+    },
+    {
+      "url": "https://www.dark.design",
+      "status": "ok",
+      "dir": "data/library/styles/www.dark.design"
+    },
+    {
+      "url": "https://collectui.com",
+      "status": "ok",
+      "dir": "data/library/styles/collectui.com"
+    },
+    {
+      "url": "https://www.checklist.design",
+      "status": "ok",
+      "dir": "data/library/styles/www.checklist.design"
+    },
+    {
+      "url": "https://www.cosmos.so",
+      "status": "ok",
+      "dir": "data/library/styles/www.cosmos.so"
+    },
+    {
+      "url": "https://dribbble.com",
+      "status": "ok",
+      "dir": "data/library/styles/dribbble.com"
+    },
+    {
+      "url": "https://www.behance.net",
+      "message": "page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.behance.net/\nCall log:\n  - navigating to \"https://www.behance.net/\", waiting until \"domcontentloaded\"\n",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.figma.com/community",
+      "message": "HTTP 403 em https://www.figma.com/community",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.affectui.com/?ref=inspora&utm_source=inspora&utm_medium=referral&utm_campaign=feed",
+      "status": "ok",
+      "dir": "data/library/styles/www.affectui.com"
+    },
+    {
+      "url": "https://www.inspora.design/posts/green-dotted-button",
+      "message": "HTTP 429 em https://www.inspora.design/posts/green-dotted-button",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://pageflows.com/post/ios/onboarding/revolut/",
+      "status": "ok",
+      "dir": "data/library/styles/pageflows.com"
+    },
+    {
+      "url": "https://saasframe.privacyboard.io/",
+      "status": "ok",
+      "dir": "data/library/styles/saasframe.privacyboard.io"
+    },
+    {
+      "url": "https://privacyboard.io/?utm_source=saasframe&utm_medium=referral&utm_campaign=footer_badge",
+      "status": "ok",
+      "dir": "data/library/styles/privacyboard.io"
+    },
+    {
+      "url": "https://www.instagram.com/_rakeshmondal/",
+      "status": "ok",
+      "dir": "data/library/styles/www.instagram.com"
+    },
+    {
+      "url": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3i9veHfa1rQjiRYAipZe0FJL2XnKR9iKhiYf2VKn7JxXbsY4qPSmzJpHo24HQNQSqNI7xc_IOi?gv=true",
+      "status": "ok",
+      "dir": "data/library/styles/calendar.google.com"
+    },
+    {
+      "url": "https://www.skolasti.com/",
+      "status": "ok",
+      "dir": "data/library/styles/www.skolasti.com"
+    },
+    {
+      "url": "https://uxofai.design/",
+      "message": "HTTP 402 em https://uxofai.design/",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://motionguide.ai/",
+      "status": "ok",
+      "dir": "data/library/styles/motionguide.ai"
+    },
+    {
+      "url": "https://rakeshmondal.in/",
+      "status": "ok",
+      "dir": "data/library/styles/rakeshmondal.in"
+    },
+    {
+      "url": "https://maxibestof.one/",
+      "message": "HTTP 403 em https://maxibestof.one/",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "http://weloveproduct.co/",
+      "message": "HTTP 403 em http://weloveproduct.co/",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://x.com/nicelydoneclub",
+      "message": "page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://x.com/nicelydoneclub\nCall log:\n  - navigating to \"https://x.com/nicelydoneclub\", waiting until \"domcontentloaded\"\n",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.linkedin.com/company/nicelydone",
+      "message": "HTTP 403 em https://www.linkedin.com/company/nicelydone",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://x.com/phantom",
+      "message": "page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://x.com/phantom\nCall log:\n  - navigating to \"https://x.com/phantom\", waiting until \"domcontentloaded\"\n",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://x.com/minimal_gallery",
+      "message": "page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://x.com/minimal_gallery\nCall log:\n  - navigating to \"https://x.com/minimal_gallery\", waiting until \"domcontentloaded\"\n",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://pinterest.com/minimal_gallery/",
+      "status": "ok",
+      "dir": "data/library/styles/pinterest.com"
+    },
+    {
+      "url": "https://linkedin.com/minimal_gallery",
+      "message": "HTTP 404 em https://linkedin.com/minimal_gallery",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://readymag.com/websites-of-the-year/?utm_source=minimalgallery&utm_medium=partnership_banner&utm_campaign=woty26&utm_content=woty_voting",
+      "status": "ok",
+      "dir": "data/library/styles/readymag.com"
+    },
+    {
+      "url": "https://httpster.net/type/showcase/",
+      "status": "ok",
+      "dir": "data/library/styles/httpster.net"
+    },
+    {
+      "url": "https://www.makingsoftware.com/?ref=httpster.net",
+      "message": "HTTP 429 em https://www.makingsoftware.com/?ref=httpster.net",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.footer.design/?ref=httpster.net",
+      "status": "ok",
+      "dir": "data/library/styles/www.footer.design"
+    },
+    {
+      "url": "https://wam.studio/?ref=httpster.net",
+      "message": "page.screenshot: Target page, context or browser has been closed\nBrowser logs:\n\n[pid=4666][err] ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'\n[pid=4666][err] ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory\n[pid=4666][err] ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings\n[pid=4666][err] ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: No such file or directory\n[pid=4666][err] ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name\n[pid=4666][err] ALSA lib conf.c:5207:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory\n[pid=4666][err] ALSA lib conf.c:5730:(snd_config_expand) [error.core] Evaluate error: No such file or directory\n[pid=4666][err] ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default\n[pid=4666][err] [4943:4943:1125/103550.132138:ERROR:media/audio/alsa/alsa_util.cc:204] PcmOpen: plug:default,No such file or directory\n[pid=4666][err] [4666:4685:1125/103550.136826:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136882:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136896:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136908:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136920:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136932:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136944:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136956:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136968:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136980:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.136992:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.137004:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.137016:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4685:1125/103550.137028:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=4666][err] [4666:4696:1125/103552.211314:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6398: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103552.237140:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6409: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103552.239098:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6411: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103555.811912:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6440: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103555.893392:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6451: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103555.896206:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6453: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103556.220737:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6478: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103556.408059:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6490: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103556.434510:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6501: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103556.436350:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6503: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103556.833002:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6528: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103556.903677:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6539: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103556.905839:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6541: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.290985:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6566: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.294467:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6571: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.416633:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6586: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.491018:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6597: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.493223:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6598: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.714718:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6623: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.912319:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6634: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.991015:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6645: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103557.993305:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6646: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.203469:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6672: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.210155:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6681: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.337312:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6692: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.410403:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6703: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.412605:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6705: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.597167:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6730: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.603738:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6739: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.730215:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6750: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.794689:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6761: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103558.797033:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6770: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103602.291084:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6798: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103602.709532:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6810: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103604.627650:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6833: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103604.654821:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6844: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103604.657571:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6845: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103605.424739:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6874: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103605.497930:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6885: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103605.500110:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6893: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103607.908066:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6929: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103612.248477:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6941: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103612.303731:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6952: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103612.307207:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6954: Permission denied (13)\n[pid=4666][err] [6954:6972:1125/103617.015569:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103617.020009:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103617.040689:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103617.042542:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103617.095919:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103617.098729:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103617.172071:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103617.174066:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103618.022505:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [6954:6972:1125/103618.024335:ERROR:cc/tiles/tile_manager.cc:1047] WARNING: tile memory limits exceeded, some content may not draw\n[pid=4666][err] [4666:4696:1125/103624.846322:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6983: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103624.872840:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6994: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103624.874801:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 6996: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103625.152998:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7023: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103625.180392:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7034: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103625.182144:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7035: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103625.429547:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7062: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103628.737582:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7117: Permission denied (13)\n[pid=4666][err] Warning: Couldn't load Vulkan: Error loading shared library libvk_swiftshader.so: No such file or directory\n[pid=4666][err]     at operator() (../../third_party/dawn/src/dawn/native/vulkan/BackendVk.cpp:321)\n[pid=4666][err] \n[pid=4666][err] Warning: vkCreateInstance: Found no drivers!\n[pid=4666][err] Warning: vkCreateInstance failed with VK_ERROR_INCOMPATIBLE_DRIVER\n[pid=4666][err]     at CheckVkSuccessImpl (../../third_party/dawn/src/dawn/native/vulkan/VulkanError.cpp:106)\n[pid=4666][err] \n[pid=4666][err] [4666:4696:1125/103629.710586:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7126: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103629.739467:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7137: Permission denied (13)\n[pid=4666][err] [4666:4696:1125/103629.741853:ERROR:content/browser/zygote_host/zygote_host_impl_linux.cc:330] Failed to adjust OOM score of renderer with pid 7139: Permission denied (13)\n[pid=4666][err] [1125/103647.654019:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654120:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654162:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654193:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654224:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654263:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654297:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654325:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654350:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654384:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654419:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.654973:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: No such file or directory (2)\n[pid=4666][err] [1125/103647.654989:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: No such file or directory (2)\n[pid=4666][err] [4666:4666:1125/103647.676716:ERROR:content/browser/gpu/gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=133\n[pid=4666][err] [4666:4666:1125/103647.676746:FATAL:content/browser/gpu/gpu_data_manager_impl_private.cc:385] GPU process isn't usable. Goodbye.\n[pid=4666][err] [1125/103647.684220:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684403:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684449:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684491:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684522:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684561:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684589:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684616:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684640:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684674:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684704:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684742:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684777:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684805:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684832:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684860:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684892:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684933:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684962:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.684991:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685018:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685045:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685070:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685102:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685133:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685163:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685190:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685217:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685244:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685268:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685292:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685319:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685347:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685389:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685419:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685445:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685474:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.685505:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:95] sched_getscheduler: Function not implemented (38)\n[pid=4666][err] [1125/103647.686740:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq: No such file or directory (2)\n[pid=4666][err] [1125/103647.686757:ERROR:third_party/crashpad/crashpad/util/file/file_io_posix.cc:145] open /sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq: No such file or directory (2)\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.jackywinter.gallery/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://drams.framer.website/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://mobbin.com/?via=httpster",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://bauhausclock.com/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://visualjournal.it/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://benvenusa.com/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://developments.media/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://patrickmason.studio/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.overpass.com/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.snohetta.com/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.wiz.io/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://viens-la.com/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://middlename.co.uk/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://ossa.wine/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://vivienscreative.com.au/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.uspsdelivers.com/2020-2021-generational-research-report/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://counter-forms.com/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://uncut.wtf/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.livesurface.com/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.buffet.digital/?ref=httpster.net",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://suupercharged.substack.com/subscribe",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://twitter.com/navbargallery",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.supercharged.design/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://footer.design/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://x.com/Suupercharged/status/1721567368906993788",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://dub.sh/navbar-mobbin",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://y5k.design/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.trueform.agency/?utm_source=dark.design&utm_medium=referral&utm_campaign=hero",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://billow.so/?via=dark",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.framer.com/?via=cedric_design",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://go.panda.network/advertise?ref=bestdesignsonx.com",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.adobe.com/in/products/photoshop/edit-photos.html?utm_source=collectui.com&utm_medium=referral&utm_campaign=sponsor",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.adobe.com/in/products/photoshop/generative-fill.html?utm_source=collectui.com&utm_medium=referral&utm_campaign=sponsor",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.adobe.com/in/products/photoshop/online.html?utm_source=collectui.com&utm_medium=referral&utm_campaign=sponsor",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://bestdesignsonx.com/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://usepanda.com/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://currencyx.app/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "http://curations.supply/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://designerdailyreport.com/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://flatuicolors.com/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://thestocks.im/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://apps.apple.com/app/apple-store/id1577975475",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.tiktok.com/@cosmos",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://x.com/thecosmos",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://mobbin.com/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://refero.design/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.inspora.design/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.saasframe.io/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://www.saasui.design/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
+      "status": "erro",
+      "retryAfter": null
+    },
+    {
+      "url": "https://nicelydone.club/",
+      "message": "browser.newContext: Target page, context or browser has been closed",
       "status": "erro",
       "retryAfter": null
     }

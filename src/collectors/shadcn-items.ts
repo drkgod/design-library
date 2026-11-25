@@ -3,7 +3,7 @@ import path from 'node:path';
 import pLimit from 'p-limit';
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from '../lib/args.js';
-import { openDb, setState, upsertRecord } from '../lib/db.js';
+import { getState, openDb, setState, upsertRecord } from '../lib/db.js';
 import { errorDetails, readJson, writeAtomic, writeJson } from '../lib/files.js';
 import { HttpClient } from '../lib/http.js';
 import { registryEntrySchema, registryIndexSchema, registryItemSchema, safeItemPath, safeSegment, type RegistryEntry, type RegistryItem } from '../lib/schema.js';
@@ -21,11 +21,25 @@ const started = new Date().toISOString();
 const exists = async (file: string) => { try { await access(file); return true; } catch { return false; } };
 
 function safeFilePath(itemDir: string, relative: string): string {
-  const normalized = path.posix.normalize(relative.replaceAll('\\', '/')).replace(/^\/+/, '');
-  if (!normalized || normalized === '.' || normalized.startsWith('../') || normalized.includes('/../')) throw new Error(`Caminho de arquivo inseguro: ${relative}`);
-  const target = path.resolve(itemDir, 'files', normalized);
-  if (!target.startsWith(`${path.resolve(itemDir, 'files')}${path.sep}`)) throw new Error(`Arquivo fora do item: ${relative}`);
+  const raw = relative.replaceAll('\\', '/').replace(/^\/+/, '');
+  const normalized = path.posix.normalize(raw);
+  // Alguns registries publicam arquivos fora da pasta do componente (ex.: ../../skills).
+  // Preservamos o conteúdo, mas nunca deixamos o caminho escapar do item.
+  const external = normalized.startsWith('../') || normalized.includes('/../');
+  const stripped = normalized.replace(/^(\.\.\/)+/, '');
+  if (!stripped || stripped === '.' || stripped.startsWith('../') || stripped.includes('/../')) throw new Error(`Caminho de arquivo inseguro: ${relative}`);
+  const target = path.resolve(itemDir, external ? 'external' : 'files', stripped);
+  const base = path.resolve(itemDir, external ? 'external' : 'files');
+  if (!target.startsWith(`${base}${path.sep}`)) throw new Error(`Arquivo fora do item: ${relative}`);
   return target;
+}
+
+function itemUrls(registry: RegistryEntry, itemName: string): string[] {
+  const encoded = itemName.split('/').map(encodeURIComponent).join('/');
+  const withName = registry.url.replace('{name}', encoded);
+  return withName.includes('{style}')
+    ? ['new-york', 'default'].map(style => withName.replace('{style}', style))
+    : [withName];
 }
 
 async function saveItem(registry: RegistryEntry, item: RegistryItem, payload: unknown, itemUrl: string, fromIndex: boolean) {
@@ -74,13 +88,24 @@ async function main() {
       const itemDir = path.join('data/library/components', safeSegment(registry.name), safeItemPath(item.name));
       const metaFile = path.join(itemDir, 'meta.yaml');
       if (args.resume && await exists(metaFile)) { skipped++; return; }
+      if (args.resume) {
+        const previous = getState(db, 'shadcn-items', key);
+        const status = previous?.erro ? (JSON.parse(previous.erro) as { status?: number }).status : undefined;
+        if (status && [401, 402, 403, 404].includes(status)) { skipped++; return; }
+      }
       try {
         const inline = (item.files ?? []).some(f => typeof f.content === 'string');
-        const itemUrl = registry.url.replace('{name}', item.name.split('/').map(encodeURIComponent).join('/'));
         let payload: unknown = item;
         let normalized = item;
+        let itemUrl = itemUrls(registry, item.name)[0]!;
         if (!inline) {
-          const rawItem = await http.json<unknown>(itemUrl);
+          let rawItem: unknown = null;
+          let lastError: unknown;
+          for (const candidate of itemUrls(registry, item.name)) {
+            try { itemUrl = candidate; rawItem = await http.json<unknown>(candidate); break; }
+            catch (error) { lastError = error; }
+          }
+          if (rawItem === null) throw lastError;
           const result = registryItemSchema.safeParse(rawItem);
           if (!result.success) throw new Error(`Item fora do esquema: ${result.error.issues.slice(0, 2).map(i => i.message).join('; ')}`);
           normalized = result.data;

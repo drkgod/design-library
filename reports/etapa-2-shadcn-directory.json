@@ -1,22 +1,16 @@
 {
   "etapa": 2,
-  "inicio": "2026-11-25T12:45:31.958Z",
-  "fim": "2026-11-25T12:47:16.403Z",
+  "inicio": "2026-11-25T15:18:21.014Z",
+  "fim": "2026-11-25T15:18:53.550Z",
   "diretorio_total": 593,
   "processados": 536,
-  "sucesso": 512,
-  "falhas": 24,
-  "itens_indexados": 145182,
+  "sucesso": 519,
+  "falhas": 17,
+  "itens_indexados": 148079,
   "erros": [
     {
       "registry": "@amplo",
       "message": "HTTP 403 em https://amplo.ale.design/r/registry.json",
-      "status": 403,
-      "retryAfter": null
-    },
-    {
-      "registry": "@billingsdk",
-      "message": "HTTP 403 em https://billingsdk.com/r/registry.json",
       "status": 403,
       "retryAfter": null
     },
@@ -27,32 +21,14 @@
       "retryAfter": null
     },
     {
+      "registry": "@billingsdk",
+      "message": "HTTP 403 em https://billingsdk.com/r/registry.json",
+      "status": 403,
+      "retryAfter": null
+    },
+    {
       "registry": "@chamaac",
       "message": "HTTP 403 em https://chamaac.com/r/registry.json",
-      "status": 403,
-      "retryAfter": null
-    },
-    {
-      "registry": "@dashboardblocks",
-      "message": "HTTP 404 em https://www.dashboardblocks.com/r/{style}/registry.json",
-      "status": 404,
-      "retryAfter": null
-    },
-    {
-      "registry": "@diceui",
-      "message": "HTTP 404 em https://diceui.com/r/{style}/registry.json",
-      "status": 404,
-      "retryAfter": null
-    },
-    {
-      "registry": "@mui-treasury",
-      "message": "HTTP 403 em https://mui-treasury.com/r/registry.json",
-      "status": 403,
-      "retryAfter": null
-    },
-    {
-      "registry": "@nekode",
-      "message": "HTTP 403 em https://ui.nekode.id/r/{style}/registry.json",
       "status": 403,
       "retryAfter": null
     },
@@ -63,9 +39,9 @@
       "retryAfter": null
     },
     {
-      "registry": "@phucbm",
-      "message": "HTTP 404 em https://phucbm.com/r/registry.json",
-      "status": 404,
+      "registry": "@mui-treasury",
+      "message": "HTTP 403 em https://mui-treasury.com/r/registry.json",
+      "status": 403,
       "retryAfter": null
     },
     {
@@ -81,8 +57,8 @@
       "retryAfter": null
     },
     {
-      "registry": "@reui",
-      "message": "HTTP 404 em https://reui.io/r/{style}/registry.json",
+      "registry": "@phucbm",
+      "message": "HTTP 404 em https://phucbm.com/r/registry.json",
       "status": 404,
       "retryAfter": null
     },
@@ -93,14 +69,14 @@
       "retryAfter": null
     },
     {
-      "registry": "@shadcn-studio",
-      "message": "HTTP 404 em https://shadcnstudio.com/r/{style}/registry.json",
+      "registry": "@shadcn-table",
+      "message": "HTTP 404 em https://www.shadcn-table.com/r/default/registry.json",
       "status": 404,
       "retryAfter": null
     },
     {
-      "registry": "@shadcn-table",
-      "message": "HTTP 404 em https://www.shadcn-table.com/r/{style}/registry.json",
+      "registry": "@shadcn-studio",
+      "message": "HTTP 404 em https://shadcnstudio.com/r/default/registry.json",
       "status": 404,
       "retryAfter": null
     },
@@ -123,33 +99,15 @@
       "retryAfter": null
     },
     {
-      "registry": "@shuip",
-      "message": "HTTP 404 em https://shuip.plvo.dev/r/{style}/registry.json",
-      "status": 404,
-      "retryAfter": null
-    },
-    {
       "registry": "@svgl",
       "message": "HTTP 403 em https://svgl.app/r/registry.json",
       "status": 403,
       "retryAfter": null
     },
     {
-      "registry": "@uploadcn",
-      "message": "HTTP 404 em https://uploadcn.dev/r/{style}/registry.json",
-      "status": 404,
-      "retryAfter": null
-    },
-    {
       "registry": "@heatmap",
       "message": "HTTP 403 em https://shadcn-heatmap.pages.dev/r/registry.json",
       "status": 403,
-      "retryAfter": null
-    },
-    {
-      "registry": "@wisty",
-      "message": "HTTP 404 em https://ui.wisty.ai/r/{style}/registry.json",
-      "status": 404,
       "retryAfter": null
     }
   ]
