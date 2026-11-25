@@ -29,6 +29,7 @@ async function capture(browser: Browser, url: string): Promise<CapturedStyle> {
     if (response && response.status() >= 400) throw new Error(`HTTP ${response.status()} em ${url}`);
     await page.waitForTimeout(1800);
     const data = await page.evaluate(() => {
+      const root = getComputedStyle(document.documentElement);
       const body = getComputedStyle(document.body);
       const headings = [...document.querySelectorAll('h1,h2,h3')].slice(0, 12).map(el => {
         const s = getComputedStyle(el); return { tag: el.tagName.toLowerCase(), fontFamily: s.fontFamily, fontSize: s.fontSize, fontWeight: s.fontWeight, lineHeight: s.lineHeight, color: s.color };

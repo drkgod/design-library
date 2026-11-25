@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import path from 'node:path';
 import pLimit from 'p-limit';
-import { access, mkdir, writeFile } from 'node:fs/promises';
+import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from '../lib/args.js';
 import { openDb, setState, upsertRecord } from '../lib/db.js';
 import { errorDetails, readJson, writeAtomic, writeJson } from '../lib/files.js';

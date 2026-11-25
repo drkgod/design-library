@@ -21,7 +21,7 @@ describe('esquema único', () => {
   it('classifica modos por palavras-chave sem adivinhar os demais', () => {
     expect(inferModo('Data table com filtros')).toBe('operate');
     expect(inferModo('Pricing hero para landing page')).toBe('persuade');
-    expect(inferModo('Dashboard com pricing')).toBe('operate');
+    expect(inferModo('Dashboard com pricing')).toBe('operate'); // operate tem precedência
     expect(inferModo('Animated WebGL background')).toBe('experience');
     expect(inferModo('Button')).toBeNull();
   });

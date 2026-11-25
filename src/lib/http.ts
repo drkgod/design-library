@@ -85,7 +85,7 @@ export class HttpClient {
   }
 
   async fetch(url: string, options: FetchTextOptions = {}): Promise<FetchResult> {
-    new URL(url);
+    new URL(url); // valida antes de qualquer IO
     if (!(options.refresh ?? this.refresh)) {
       const hit = await this.cached(url);
       if (hit) return hit;

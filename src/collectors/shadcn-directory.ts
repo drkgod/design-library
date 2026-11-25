@@ -4,7 +4,7 @@ import path from 'node:path';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { parseArgs } from '../lib/args.js';
 import { openDb, setState, upsertRecords } from '../lib/db.js';
-import { errorDetails, writeJson } from '../lib/files.js';
+import { errorDetails, readJson, writeJson } from '../lib/files.js';
 import { HttpClient } from '../lib/http.js';
 import { registryEntrySchema, registryIndexSchema, safeSegment, type RegistryEntry, type LibraryRecord } from '../lib/schema.js';
 import { itemRecord } from '../normalize/shadcn.js';

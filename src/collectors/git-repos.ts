@@ -5,7 +5,7 @@ import { cp, mkdir, readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from '../lib/args.js';
 import { openDb, setState, upsertRecord } from '../lib/db.js';
-import { errorDetails, writeAtomic, writeJson } from '../lib/files.js';
+import { errorDetails, readJson, writeAtomic, writeJson } from '../lib/files.js';
 import { detectLicense } from '../lib/license.js';
 import { inferModo, recordSchema, safeSegment, type LibraryRecord } from '../lib/schema.js';
 import { stringify } from 'yaml';
